@@ -1,0 +1,7 @@
+{
+    "DESIGN_NAME": "ai01_dot16",
+    "VERILOG_FILES": ["dir::rtl/ai01_dot16.sv"],
+    "PDK": "sky130A",
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10
+}

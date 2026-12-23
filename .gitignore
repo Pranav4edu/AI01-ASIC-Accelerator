@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+sim_build*/
+results.xml
+*.vcd
+*.fst
+runs/
+synthesis/
+.DS_Store
